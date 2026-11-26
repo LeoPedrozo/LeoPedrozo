@@ -90,6 +90,7 @@ Computer Engineer, graduated with distinction from FP-UNA, with over 4 years of 
 - Developed a medical image registration method based on CPS, a mathematical method from the shape descriptor family: CPS represents each image's contour, and a cost matrix finds the optimal rotation and point correspondences for landmark-based registration.
 - Evaluated the method on CT and MR images from the public RIRE dataset (Vanderbilt University): on a test patient's slices it reached 72.80% accuracy for 10 extracted points, with a 1% error threshold (≈ 5.12 pixels).
 - Implemented the processing pipeline in Python with SimpleITK.
+- Published an interactive demo, [CPS Web Viewer](https://leopedrozo.github.io/cps-web-viewer/), to explore the registration experiments (false-color overlay, checkerboard, difference maps and landmark audit).
 - Funded by FP-UNA through its Program for Strengthening Science, Technology and Innovation (2025), and sponsored by Excelsis S.A.
 - Worked alongside leading researchers from FP-UNA and FIUNA in a multidisciplinary group.
 
@@ -125,6 +126,7 @@ Spanish (native) · Guarani (native) · English (advanced reading and writing, i
 
 | Repository | Description |
 |---|---|
+| [cps-web-viewer](https://github.com/LeoPedrozo/cps-web-viewer) · [live demo](https://leopedrozo.github.io/cps-web-viewer/) | Data analysis and medical image processing demo: interactive viewer for CT/MR registration experiments with the CPS descriptor on the public RIRE dataset. **Stack:** Python (SimpleITK, FreeSurfer SynthSeg; TRE, DSC, HD95 and Wilcoxon metrics exported to JSON), JavaScript (Canvas, SVG), Tailwind CSS, GitHub Pages. |
 | [envio_masivo_sms_vox](https://github.com/LeoPedrozo/envio_masivo_sms_vox) | PL/SQL procedure for bulk SMS sending through the Vox Paraguay API. |
 | [simpleITKnotebooks](https://github.com/LeoPedrozo/simpleITKnotebooks) | Medical image processing notebooks with SimpleITK. |
 | [MEIA](https://github.com/LeoPedrozo/MEIA) | Exercises from an AI training workshop. |

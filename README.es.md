@@ -90,6 +90,7 @@ Ingeniero en Informática, graduado distinguido de la FP-UNA, con más de 4 año
 - Desarrollé un método de registro de imágenes médicas basado en el CPS, un método matemático de la familia de los descriptores de forma (*shape descriptors*): el CPS representa el contorno de cada imagen y una matriz de costos determina la rotación óptima y los puntos correspondientes para un registro por puntos de referencia.
 - Evalué el método con imágenes de CT y RM de la base pública RIRE (Universidad de Vanderbilt): en los cortes de un paciente de prueba alcanzó una precisión del 72,80 % para 10 puntos extraídos, con un umbral de error del 1 % (≈ 5,12 píxeles).
 - Implementé el procesamiento en Python con SimpleITK.
+- Publiqué una demo interactiva, [CPS Web Viewer](https://leopedrozo.github.io/cps-web-viewer/), para explorar los experimentos de registro (superposición en falso color, tablero de ajedrez, mapas de diferencia y auditoría de landmarks).
 - Proyecto financiado con fondos de la FP-UNA, a través de su Programa de Fortalecimiento para el Desarrollo de la Ciencia, Tecnología e Innovación (2025), y patrocinado por Excelsis S.A.
 - Trabajé junto a investigadores destacados de la FP-UNA y la FIUNA, en un grupo multidisciplinario.
 
@@ -125,6 +126,7 @@ Español (nativo) · Guaraní (nativo) · Inglés (avanzado en lectura y escritu
 
 | Repositorio | Descripción |
 |---|---|
+| [cps-web-viewer](https://github.com/LeoPedrozo/cps-web-viewer) · [demo en vivo](https://leopedrozo.github.io/cps-web-viewer/) | Demo de análisis de datos y procesamiento de imágenes médicas: visor interactivo de experimentos de registro CT/RM con el descriptor CPS sobre la base pública RIRE. **Stack:** Python (SimpleITK, FreeSurfer SynthSeg; métricas TRE, DSC, HD95 y Wilcoxon exportadas a JSON), JavaScript (Canvas, SVG), Tailwind CSS, GitHub Pages. |
 | [envio_masivo_sms_vox](https://github.com/LeoPedrozo/envio_masivo_sms_vox) | Procedimiento PL/SQL para envío masivo de SMS con la API de Vox Paraguay. |
 | [simpleITKnotebooks](https://github.com/LeoPedrozo/simpleITKnotebooks) | Notebooks de procesamiento de imágenes médicas con SimpleITK. |
 | [MEIA](https://github.com/LeoPedrozo/MEIA) | Ejercicios de un taller de entrenamiento en IA. |
